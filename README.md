@@ -12,7 +12,7 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=swezydev&label=Profile%20Views&color=0066ff&style=for-the-badge&abbreviated=true" alt="Profile Views" />
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github-star-counter.workers.dev%2Fuser%2FSwezyDev&query=%24.stars&color=0066ff&label=Total%20Stars&style=for-the-badge" alt="Total Stars" />
+  <img src="https://img.shields.io/badge/dynamic/json?url=https://api.github-star-counter.workers.dev/user/SwezyDev&query=%24.stars&color=0066ff&label=Total%20Stars&style=for-the-badge" alt="Total Stars" />
   <img src="https://img.shields.io/github/followers/swezydev?label=Followers&color=0066ff&style=for-the-badge" alt="Followers" />
   <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FSwezyDev&query=%24.public_repos&label=Repositories&color=0066ff&style=for-the-badge" alt="Repositories" />
 </p>
